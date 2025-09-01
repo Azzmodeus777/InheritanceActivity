@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\bin\Debug\Pino_SimpleInheritance.exe.config
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\bin\Debug\Pino_SimpleInheritance.exe
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\bin\Debug\Pino_SimpleInheritance.pdb
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\obj\Debug\Pino_SimpleInheritance.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\obj\Debug\Pino_SimpleInheritance.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\obj\Debug\Pino_SimpleInheritance.exe
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\obj\Debug\Pino_SimpleInheritance.pdb
+C:\Users\ACT-STUDENT\Desktop\InheritanceEXER_06\Pino_SimpleInheritance\Pino_SimpleInheritance\obj\Debug\Pino_SimpleInheritance.exe.config
