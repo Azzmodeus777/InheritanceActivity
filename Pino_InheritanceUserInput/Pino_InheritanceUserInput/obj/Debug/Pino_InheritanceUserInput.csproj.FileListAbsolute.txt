@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\bin\Debug\Pino_InheritanceUserInput.exe.config
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\bin\Debug\Pino_InheritanceUserInput.exe
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\bin\Debug\Pino_InheritanceUserInput.pdb
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\obj\Debug\Pino_InheritanceUserInput.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\obj\Debug\Pino_InheritanceUserInput.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\obj\Debug\Pino_InheritanceUserInput.exe
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\obj\Debug\Pino_InheritanceUserInput.pdb
+C:\Users\ACT-STUDENT\Desktop\Inheritance with input\Pino_InheritanceUserInput\Pino_InheritanceUserInput\obj\Debug\Pino_InheritanceUserInput.exe.config
